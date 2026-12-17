@@ -1,8 +1,6 @@
 
           <div class="publications">
-            <h2>selected publications <a href="publications/">[full list]</a></h2>
-            (*) denotes equal contribution
-            <br>
-            <br>
+            <h2>selected publications <a href="{{ '/publications/' | relative_url }}">[all {% bibliography_count -f papers %} papers]</a></h2>
+            {% include publication_legend.html %}
             {% bibliography -f papers -q @*[selected=true]* %}
           </div>
